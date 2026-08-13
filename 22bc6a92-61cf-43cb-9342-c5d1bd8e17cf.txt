@@ -1,0 +1,723 @@
+True
+
+FullName                                                         
+--------                                                         
+C:\Users\Boopesh\Projects\dhonis-cricket\public                  
+C:\Users\Boopesh\Projects\dhonis-cricket\src                     
+C:\Users\Boopesh\Projects\dhonis-cricket\.gitignore              
+C:\Users\Boopesh\Projects\dhonis-cricket\Dhonis Cricket          
+C:\Users\Boopesh\Projects\dhonis-cricket\index.html              
+C:\Users\Boopesh\Projects\dhonis-cricket\package.json            
+C:\Users\Boopesh\Projects\dhonis-cricket\README.md               
+C:\Users\Boopesh\Projects\dhonis-cricket\tsconfig.json           
+C:\Users\Boopesh\Projects\dhonis-cricket\vite.config.ts          
+C:\Users\Boopesh\Projects\dhonis-cricket\public\assets           
+C:\Users\Boopesh\Projects\dhonis-cricket\public\assets\logo.png  
+C:\Users\Boopesh\Projects\dhonis-cricket\src\game                
+C:\Users\Boopesh\Projects\dhonis-cricket\src\types               
+C:\Users\Boopesh\Projects\dhonis-cricket\src\ui                  
+C:\Users\Boopesh\Projects\dhonis-cricket\src\main.ts             
+C:\Users\Boopesh\Projects\dhonis-cricket\src\styles.css          
+C:\Users\Boopesh\Projects\dhonis-cricket\src\vite-env.d.ts       
+C:\Users\Boopesh\Projects\dhonis-cricket\src\game\CricketScene.ts
+C:\Users\Boopesh\Projects\dhonis-cricket\src\game\MatchEngine.ts 
+C:\Users\Boopesh\Projects\dhonis-cricket\src\types\game.ts       
+C:\Users\Boopesh\Projects\dhonis-cricket\src\ui\UIManager.ts     
+
+
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+Add-Content : Stream was not readable.
+At C:\Users\Boopesh\AppData\Local\Temp\ps-script-b1776066-b390-4293-849d-da0ba41656f7.ps1:19 char:9
++         Add-Content -Path $OutputFile -Value $Content -Encoding UTF8
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\Boopes...3c7b39bef26.txt:String) [Add-Content], ArgumentExcep 
+   tion
+    + FullyQualifiedErrorId : GetContentWriterArgumentError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
